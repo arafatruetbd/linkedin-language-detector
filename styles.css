@@ -1,0 +1,18 @@
+#language-detector-badge {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  padding: 12px 18px;
+  font-size: 14px;
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+  z-index: 9999;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  font-family: Arial, sans-serif;
+  transition: transform 0.2s ease;
+}
+
+#language-detector-badge:hover {
+  transform: scale(1.05);
+}
